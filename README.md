@@ -1,32 +1,30 @@
-# My Advent of AI Slop entry
+# Neurospice Power Plant — AuDHD Energy Sources & Drains (Day 13)
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Built for Day 13 (**"Energy sources"**) of [Advent of AI Slop](https://advent-of-slop.quesma.com).
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+A playful interactive diagram showing how an **AuDHD (neurospice)** brain works—what powers it up, what secretly drains the battery, and the everyday tug-of-war between the ADHD Spark and Autistic Cozy lobes:
 
-## Publishing
+- **Interactive Neurospice Brain Reactor**: Animated twin-lobe brain mascot (wearing headphones when audio stimming is active!) with live battery states (`Potato Cocoon`, `Buffering Squirrel`, `Cozy & Charged!`, `Cosmic Hyperfocus!`) and flowing fuel/drain ribbons.
+- **Fuel & Drain Sticker Mixer + Custom Triggers**: Toggle 16 relatable fuels and drains (Special Interest Hyperfocus, Noise-Canceling + Same Song ×47, The Big Overhead Light, 4 PM Waiting Mode, Heavy Masking) or add your own custom fuels and drains live.
+- **Daily Mood Presets**: Switch between `Cozy Hyperfocus`, `Classic AuDHD Day`, `Zero-Spoon Potato Mode`, `2 AM Goblin Mode`, or `Random Day`.
+- **24-Hour AuDHD Battery Rollercoaster**: Interactive SVG curve comparing expected linear energy against real AuDHD spikes, Waiting Mode freezes, and midnight zoomies.
+- **ADHD vs. Autism Tug-of-War**: Relatable everyday scenarios paired with practical "Peace Treaty" strategies.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## Sources
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+- Typography via [Google Fonts](https://fonts.google.com/) (`Fredoka` and `Nunito`).
+- All illustrations, animated brain reactor, flow charts, and interactive controls are generated in-browser with TypeScript, SVG, and CSS using relative links (`./`), with no backend server.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## How it was made
 
-## More
+- **Model**: Gemini 4 Hydrogen
+- **Agent**: Antigravity
+- **Tokens used**: Not directly exposed by the runtime environment.
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+## Commands
 
 ```sh
 pnpm install
 pnpm dev      # http://localhost:5173/
-pnpm build
+pnpm build    # typecheck and build to dist/
 ```
